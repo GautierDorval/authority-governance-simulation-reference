@@ -5,6 +5,18 @@
 > as defined in the normative standard:  
 > https://github.com/GautierDorval/interpretive-governance-manifest (pinned releases preferred)
 
+## Related research publication / Publication de recherche associée
+
+**Book DOI / DOI du livre** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+**EN.** The monograph develops the broader research framework connecting interpretation, authority and action admission. Cite the book using its DOI and this simulation reference using its own source revision.
+
+**FR.** La monographie développe le cadre de recherche reliant interprétation, autorité et admission d’actions. Le livre se cite par son DOI et cette référence de simulation par sa propre révision source.
+
+Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
+
 ## Critical notices
 
 **This is NOT production code.**  
